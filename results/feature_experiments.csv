@@ -1,0 +1,4 @@
+experiment,features,max_depth,max_features,min_samples_leaf,n_estimators,N,R2,RMSE,Bias
+Exp1,"t2m,snowdepth,swvl1,swvl2,swvl3,swvl4",5,sqrt,10,100,365,0.6003310370505203,11.68815176262442,-4.595294013768671
+Exp2,"t2m,snowdepth,swvl1,swvl2,swvl3,swvl4,TDD",5,sqrt,5,100,365,0.6284994903011294,11.268739441605325,-4.751691058603517
+Exp3,"t2m,snowdepth,swvl1,swvl2,swvl3,swvl4,TDD,FDD",10,sqrt,1,100,365,0.6337230886157748,11.18923517296885,-5.228816791741393
