@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.cdsapirc
+.env
+*.grib
+*.bin
+*.part
+/data/ERA/
+/data/gtnp/
+/data/depth/
+/data/rf/
